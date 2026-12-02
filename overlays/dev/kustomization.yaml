@@ -9,7 +9,7 @@ resources:
 
 images:
   - name: murtaza1983/ee-pub-gists
-    newTag: sha-d8547c9443a8c866791b78ccf67fb8e3b1f1dfb2
+    newTag: sha-5e0e1ac7a70c4df619048b84d96ea3f1d7109e0f
 
 replicas:
   - name: ee-pub-gists
